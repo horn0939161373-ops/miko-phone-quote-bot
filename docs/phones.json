@@ -74,7 +74,7 @@
   {
     "id": "Apple 蘋果 iPhone 18 Pro (512GB)",
     "title": "Apple 蘋果 iPhone 18 Pro (512GB)",
-    "price": 49290,
+    "price": 49190,
     "msrp": 51900,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -114,7 +114,7 @@
   {
     "id": "Apple 蘋果 iPhone 17 Pro Max (256GB)",
     "title": "Apple 蘋果 iPhone 17 Pro Max (256GB)",
-    "price": 40390,
+    "price": 40290,
     "msrp": 44900,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -320,6 +320,62 @@
     "url": "https://www.miko3c.com/price/phone/"
   },
   {
+    "id": "vivo X Fold6",
+    "title": "vivo X Fold6",
+    "price": 63990,
+    "msrp": 67990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 Pro Max (12G/512G)",
+    "title": "vivo X500 Pro Max (12G/512G)",
+    "price": 50990,
+    "msrp": 53990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 Pro Max (16G/512G)",
+    "title": "vivo X500 Pro Max (16G/512G)",
+    "price": 55990,
+    "msrp": 58990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 Pro Max (12G/1TB)",
+    "title": "vivo X500 Pro Max (12G/1TB)",
+    "price": 72990,
+    "msrp": 74990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 Pro (12G/256G)",
+    "title": "vivo X500 Pro (12G/256G)",
+    "price": 44990,
+    "msrp": 49990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 (12G/256G)",
+    "title": "vivo X500 (12G/256G)",
+    "price": 35990,
+    "msrp": 38990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
+    "id": "vivo X500 (12G/512G)",
+    "title": "vivo X500 (12G/512G)",
+    "price": 39990,
+    "msrp": 43990,
+    "cover": "",
+    "url": "https://www.miko3c.com/price/phone/"
+  },
+  {
     "id": "POCO X8 (8+256GB)",
     "title": "POCO X8 (8+256GB)",
     "price": 9490,
@@ -346,7 +402,7 @@
   {
     "id": "vivo V80 Lite (8+128GB)",
     "title": "vivo V80 Lite (8+128GB)",
-    "price": 10990,
+    "price": 10490,
     "msrp": 18990,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -418,7 +474,7 @@
   {
     "id": "POCO F9 Ultra (12+256GB)",
     "title": "POCO F9 Ultra (12+256GB)",
-    "price": 23590,
+    "price": 22990,
     "msrp": 26999,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -578,7 +634,7 @@
   {
     "id": "Google Pixel 11 Pro (12/256GB)",
     "title": "Google Pixel 11 Pro (12/256GB)",
-    "price": 31390,
+    "price": 30890,
     "msrp": 36990,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -586,7 +642,7 @@
   {
     "id": "Google Pixel 11 Pro (16/512GB)",
     "title": "Google Pixel 11 Pro (16/512GB)",
-    "price": 35990,
+    "price": 35390,
     "msrp": 40990,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -754,7 +810,7 @@
   {
     "id": "索尼 SONY Xperia 1 VIII (12G/256G)",
     "title": "索尼 SONY Xperia 1 VIII (12G/256G)",
-    "price": 39290,
+    "price": 38890,
     "msrp": 44800,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
@@ -1040,14 +1096,6 @@
     "url": "https://www.miko3c.com/price/phone/"
   },
   {
-    "id": "Redmi 紅米 Note 15 4G (6+128GB)",
-    "title": "Redmi 紅米 Note 15 4G (6+128GB)",
-    "price": 4890,
-    "msrp": 5999,
-    "cover": "",
-    "url": "https://www.miko3c.com/price/phone/"
-  },
-  {
     "id": "Redmi 紅米 Note 15 Pro+ 5G (12+256GB)",
     "title": "Redmi 紅米 Note 15 Pro+ 5G (12+256GB)",
     "price": 10390,
@@ -1092,14 +1140,6 @@
     "title": "iQOO 15 (16G/512G)",
     "price": 26490,
     "msrp": 34999,
-    "cover": "",
-    "url": "https://www.miko3c.com/price/phone/"
-  },
-  {
-    "id": "vivo X300 (16G/512G)",
-    "title": "vivo X300 (16G/512G)",
-    "price": 24490,
-    "msrp": 33490,
     "cover": "",
     "url": "https://www.miko3c.com/price/phone/"
   },
