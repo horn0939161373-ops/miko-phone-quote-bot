@@ -1,12 +1,5 @@
 [
   {
-    "at": "2026-11-26T13:46:36.876Z",
-    "ok": true,
-    "error": null,
-    "phoneCount": 163,
-    "pushCount": 0
-  },
-  {
     "at": "2026-11-26T22:52:29.100Z",
     "ok": true,
     "error": null,
@@ -344,6 +337,13 @@
   },
   {
     "at": "2026-12-18T16:42:04.441Z",
+    "ok": true,
+    "error": null,
+    "phoneCount": 156,
+    "pushCount": 0
+  },
+  {
+    "at": "2026-12-18T20:58:04.618Z",
     "ok": true,
     "error": null,
     "phoneCount": 156,
